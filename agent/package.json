@@ -6,7 +6,7 @@
   "main": "src/index.ts",
   "scripts": {
     "prepare": "npm run build",
-    "build": "frida-compile src/index.ts -o ../frida_dexdump/agent/agent.js"
+    "build": "node init && frida-compile src/index.ts -o ../frida_dexdump/agent/agent.js"
   },
   "devDependencies": {
     "@types/frida-gum": "^14.5.0",
